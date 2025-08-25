@@ -1,0 +1,20 @@
+{
+  "name": "multimodality",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "npx tsx index.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@types/node": "^24.3.0",
+    "dotenv": "^17.2.1",
+    "jimp": "^1.6.0",
+    "openai": "^5.15.0",
+    "typescript": "^5.9.2"
+  }
+}
